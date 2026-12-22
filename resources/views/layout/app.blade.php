@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -39,14 +39,14 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": "https://wishery.tech/#organization",
+    "@@context": "https://schema.org",
+    "@@type": "ProfessionalService",
+    "@@id": "https://wishery.tech/#organization",
     "name": "Wishery",
     "legalName": "Wishery Pvt Ltd",
     "url": "https://wishery.tech/",
     "logo": {
-      "@type": "ImageObject",
+      "@@type": "ImageObject",
       "url": "https://wishery.tech/wishery_logo.png"
     },
     "image": "https://wishery.tech/wishery_logo.png",
@@ -55,7 +55,7 @@
     "email": "wisherypvtltd@gmail.com",
     "telephone": "+919207944882",
     "address": {
-      "@type": "PostalAddress",
+      "@@type": "PostalAddress",
       "streetAddress": "90 A, Door No. 55/1171, Canal Road, Girinagar, Kadavanthara",
       "addressLocality": "Kochi",
       "addressRegion": "Kerala",
@@ -63,16 +63,16 @@
       "addressCountry": "IN"
     },
     "geo": {
-      "@type": "GeoCoordinates",
+      "@@type": "GeoCoordinates",
       "latitude": 9.9459153,
       "longitude": 76.3024916
     },
     "areaServed": [
-      { "@type": "State", "name": "Kerala" },
-      { "@type": "Country", "name": "India" }
+      { "@@type": "State", "name": "Kerala" },
+      { "@@type": "Country", "name": "India" }
     ],
     "contactPoint": {
-      "@type": "ContactPoint",
+      "@@type": "ContactPoint",
       "contactType": "customer service",
       "telephone": "+919207944882",
       "email": "wisherypvtltd@gmail.com",
@@ -252,9 +252,9 @@
       // Responsive switch
       function checkResponsive() {
         if ($(window).width() < 768) {
-          enableFlat(); // mobile/tablet → scroll
+          enableFlat(); // mobile/tablet â†’ scroll
         } else {
-          enable3D(); // desktop → 3D
+          enable3D(); // desktop â†’ 3D
         }
       }
 
