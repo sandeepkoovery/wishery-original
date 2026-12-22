@@ -37,6 +37,68 @@
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://wishery.tech/#organization",
+    "name": "Wishery",
+    "legalName": "Wishery Pvt Ltd",
+    "url": "https://wishery.tech/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://wishery.tech/wishery_logo.png"
+    },
+    "image": "https://wishery.tech/wishery_logo.png",
+    "description": "Wishery delivers integrated business technology, digital marketing, creative, advertising, and ERP solutions to businesses in Kochi, Kerala and beyond.",
+    "slogan": "Make Your Brand Heard, Not Just Seen",
+    "email": "wisherypvtltd@gmail.com",
+    "telephone": "+919207944882",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "90 A, Door No. 55/1171, Canal Road, Girinagar, Kadavanthara",
+      "addressLocality": "Kochi",
+      "addressRegion": "Kerala",
+      "postalCode": "682020",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 9.9459153,
+      "longitude": 76.3024916
+    },
+    "areaServed": [
+      { "@type": "State", "name": "Kerala" },
+      { "@type": "Country", "name": "India" }
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "telephone": "+919207944882",
+      "email": "wisherypvtltd@gmail.com",
+      "areaServed": "IN",
+      "availableLanguage": ["English", "Malayalam"]
+    },
+    "knowsAbout": [
+      "Digital Marketing",
+      "Search Engine Optimization",
+      "Social Media Marketing",
+      "Google Ads",
+      "Meta Ads",
+      "Web Design and Development",
+      "Branding",
+      "Video Production",
+      "Content Creation",
+      "ERP Software"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/company/iuhaa-wishery-pvt-ltd/",
+      "https://www.instagram.com/wishery._/",
+      "https://www.facebook.com/people/Wishery/61563856282906/",
+      "https://www.youtube.com/@WISHERYPVT"
+    ]
+  }
+  </script>
 </head>
 
 <body>
