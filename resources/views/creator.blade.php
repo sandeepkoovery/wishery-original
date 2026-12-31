@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Are you ready to be the part of WISHERY family? - Creator Application</title>
     <meta name="description" content="WISHERY is looking for creators across Kerala & Tamil Nadu. Join the WISHERY Creator Family today!">
+    <link rel="canonical" href="https://wishery.tech/{{ ltrim(request()->path(), '/') === '/' ? '' : request()->path() }}">
     <link rel="icon" type="image/png" href="{{ asset('favicon.ico') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

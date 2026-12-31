@@ -23,6 +23,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>@yield('title', 'Wishery')</title>
+  <link rel="canonical" href="@yield('canonical', 'https://wishery.tech' . (request()->path() === '/' ? '/' : '/' . request()->path()))">
   <meta name="title" content="@yield('title', 'Wishery')">
   <meta name="description"
     content="@yield('meta_description', 'Wishery is a performance-driven digital marketing company in Kochi, Kerala.')">
